@@ -1,0 +1,3 @@
+1.fix spot light color, ambient color down to nothing(need to research on ambient light)
+2.add crystal textures and lighting
+3.fill the water gap between water.ply

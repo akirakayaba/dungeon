@@ -1,0 +1,183 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="ShaderManager">
+      <UniqueIdentifier>{d9b49405-7d91-4864-8e3c-90d23667113e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="VaoManager">
+      <UniqueIdentifier>{6d5d45ab-1975-4242-a4f4-3121d8795fc4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Controls">
+      <UniqueIdentifier>{4555878e-65b2-47ff-8608-c94265154d83}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Transforms">
+      <UniqueIdentifier>{cde6f98d-e9d1-4532-9648-67fa57896d9c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="LightManager">
+      <UniqueIdentifier>{6e2a2df5-6775-4cb6-9e70-a050296e9d79}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="LightManager\LightManipulator">
+      <UniqueIdentifier>{0ad25182-a322-4c95-8af6-4f1f611b79a7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Utilities">
+      <UniqueIdentifier>{9be3f5bb-ba37-4cd1-be94-e78981384312}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="FlyCamera">
+      <UniqueIdentifier>{3cef0eea-1fa7-420f-95d7-edcafff1d496}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="TextureManager">
+      <UniqueIdentifier>{259ae126-aa8d-45bb-b650-ccd6339892ae}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="TextureManager\TextureLoader">
+      <UniqueIdentifier>{44ace11b-a3b1-49ab-9a59-3bc06092e9ed}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="TransperancyManager">
+      <UniqueIdentifier>{ab8d8d2f-92eb-409f-a15a-7a128e06e042}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Day&amp;Night">
+      <UniqueIdentifier>{192f655f-cd7d-4641-a71b-fab2aa3c7602}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Collision">
+      <UniqueIdentifier>{3d221b75-8055-46af-8d01-49009e0c6ba4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="SkyboxManager">
+      <UniqueIdentifier>{312d6ebf-c821-4574-a260-398de3358a48}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="glad.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ShaderManager\cShader.cpp">
+      <Filter>ShaderManager</Filter>
+    </ClCompile>
+    <ClCompile Include="ShaderManager\cShaderManager.cpp">
+      <Filter>ShaderManager</Filter>
+    </ClCompile>
+    <ClCompile Include="VAOmanager\cVAOManager.cpp">
+      <Filter>VaoManager</Filter>
+    </ClCompile>
+    <ClCompile Include="keyCallBack.cpp">
+      <Filter>Controls</Filter>
+    </ClCompile>
+    <ClCompile Include="transforms.cpp">
+      <Filter>Transforms</Filter>
+    </ClCompile>
+    <ClCompile Include="VAOmanager\meshObject.cpp">
+      <Filter>Transforms</Filter>
+    </ClCompile>
+    <ClCompile Include="LightManager\cLightManager.cpp">
+      <Filter>LightManager</Filter>
+    </ClCompile>
+    <ClCompile Include="LightManipulator.cpp">
+      <Filter>LightManager\LightManipulator</Filter>
+    </ClCompile>
+    <ClCompile Include="Utils\Util.cpp">
+      <Filter>Utilities</Filter>
+    </ClCompile>
+    <ClCompile Include="FlyCamera\cBasicFlyCamera.cpp">
+      <Filter>FlyCamera</Filter>
+    </ClCompile>
+    <ClCompile Include="FlyCamera\mouse_keyboard_async.cpp">
+      <Filter>FlyCamera</Filter>
+    </ClCompile>
+    <ClCompile Include="TextureManager\C24BitBMPpixel.cpp">
+      <Filter>TextureManager</Filter>
+    </ClCompile>
+    <ClCompile Include="TextureManager\cBasicTextureManager.cpp">
+      <Filter>TextureManager</Filter>
+    </ClCompile>
+    <ClCompile Include="TextureManager\CTextureFromBMP.cpp">
+      <Filter>TextureManager</Filter>
+    </ClCompile>
+    <ClCompile Include="TextureManager\LoadTextures.cpp">
+      <Filter>TextureManager\TextureLoader</Filter>
+    </ClCompile>
+    <ClCompile Include="TransperancyManager\TransperancyManager.cpp">
+      <Filter>TransperancyManager</Filter>
+    </ClCompile>
+    <ClCompile Include="DayNightCycle.cpp">
+      <Filter>Day&amp;Night</Filter>
+    </ClCompile>
+    <ClCompile Include="SkyboxManager.cpp">
+      <Filter>SkyboxManager</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="ShaderManager\cShaderManager.h">
+      <Filter>ShaderManager</Filter>
+    </ClInclude>
+    <ClInclude Include="GlobalOpenGL.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="VAOmanager\cVAOManager.h">
+      <Filter>VaoManager</Filter>
+    </ClInclude>
+    <ClInclude Include="keyCallBack.h">
+      <Filter>Controls</Filter>
+    </ClInclude>
+    <ClInclude Include="transforms.h">
+      <Filter>Transforms</Filter>
+    </ClInclude>
+    <ClInclude Include="VAOmanager\meshObject.h">
+      <Filter>Transforms</Filter>
+    </ClInclude>
+    <ClInclude Include="LightManager\cLightManager.h">
+      <Filter>LightManager</Filter>
+    </ClInclude>
+    <ClInclude Include="LightManipulator.h">
+      <Filter>LightManager\LightManipulator</Filter>
+    </ClInclude>
+    <ClInclude Include="Utils\util.h">
+      <Filter>Utilities</Filter>
+    </ClInclude>
+    <ClInclude Include="FlyCamera\cBasicFlyCamera.h">
+      <Filter>FlyCamera</Filter>
+    </ClInclude>
+    <ClInclude Include="FlyCamera\mouse_keyboard_async.h">
+      <Filter>FlyCamera</Filter>
+    </ClInclude>
+    <ClInclude Include="TextureManager\C24BitBMPpixel.h">
+      <Filter>TextureManager</Filter>
+    </ClInclude>
+    <ClInclude Include="TextureManager\cBasicTextureManager.h">
+      <Filter>TextureManager</Filter>
+    </ClInclude>
+    <ClInclude Include="TextureManager\CTextureFromBMP.h">
+      <Filter>TextureManager</Filter>
+    </ClInclude>
+    <ClInclude Include="TextureManager\LoadTextures.h">
+      <Filter>TextureManager\TextureLoader</Filter>
+    </ClInclude>
+    <ClInclude Include="TransperancyManager\TransperancyManager.h">
+      <Filter>TransperancyManager</Filter>
+    </ClInclude>
+    <ClInclude Include="DayNightCycle.h">
+      <Filter>Day&amp;Night</Filter>
+    </ClInclude>
+    <ClInclude Include="SkyboxManager.h">
+      <Filter>SkyboxManager</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="controls.md" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="todo.txt" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,50 @@
+
+
+Fire Model: Use the flame_xyz_rgba_n_uv.ply model from the flame.7z file
+Placement: Position fire model at appropriate location on each torch
+Texture: Apply yellow-orange fire texture (candle/fireplace color - NOT bright white)
+Transparency: Make flame mesh semi-transparent
+Animation: Scale flame mesh non-uniformly each frame along longest axis only
+Effect: Brighter flames = longer flames (flickering effect)
+
+Base Crystals: Make existing crystals semi-transparent
+Additional Crystals: Add 4 more crystals scattered near one existing crystal
+Transparency Type: Implement "order independent" transparency for all crystals
+
+Light Type: Replace all point lights with spotlights
+Direction: Lights shine downward at slight angle (not perfectly straight down)
+Realism: Simulates sun position that's not directly overhead
+Penumbra: Add soft, visible penumbra around each spotlight
+
+Transparency: Water must remain semi-transparent from all camera angles
+Underwater View: Maintain transparency even when camera is positioned underwater
+Bottom Items: Place minimum 3 objects at pool bottom
+Item Options: Mugs, barrels, dead bodies, skeletons, or similar objects
+
+Implementation: Add complete day/night lighting cycle
+Integration: System should affect all scene lighting dynamically
+
+Semi-transparent crystals (original + 4 additional)
+Order-independent transparency system
+Spotlight-based illumination with penumbra
+Underwater-capable transparent water
+Dynamic flame scaling animation
+Complete day/night lighting cycle
+
+
+(+5%) For the torches, update the flame mesh scale each frame to coincide with the “flickering”. 
+This has to be non-uniform scaling, only along the longest axis of the flame. 
+The idea is that when the fire is the “brightest” it is also the longest flame.  
+
+
+(+10%) Add a day/night cycle:
+  Pressing a button starts this cycle. Pressing it again stops the cycle.
+  The entire cycle should be 10+ seconds (like going from day to night, then back to day again, should take at least 10 seconds). 
+  Day to night:
+      Gradually drop the overall ambient (or whatever general lighting you have) down to nothing, so you only see the flames flickering. 
+      Slowly dim the spotlights AND adjust their angle so they move (like the sun would). 
+  Night to day: 
+      Gradually brighten the overall ambient (or equivalent) light. 
+      Slowly brighten the spotlight AND adjust their angle. 
+      Note: they would be going the other way (because the sun would be rising from the other side of the sky, right?)
+

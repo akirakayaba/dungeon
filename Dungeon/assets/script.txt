@@ -1,0 +1,62 @@
+import csv
+import bpy
+from collections import defaultdict
+
+# Dictionary to keep track of base names and their counts
+name_counters = defaultdict(int)
+
+# First pass: collect all mesh objects and determine base names
+mesh_objects = []
+for obj in bpy.context.scene.objects:
+    if obj.type == 'MESH':
+        mesh_objects.append(obj)
+
+# Sort objects by name to ensure consistent ordering
+mesh_objects.sort(key=lambda x: x.name)
+
+# Process each object to determine its sequential name
+object_sequential_names = {}
+
+for obj in mesh_objects:
+    # Get the base name (remove .001, .002, etc. if present)
+    base_name = obj.name
+    if '.' in base_name:
+        # Check if the part after the last dot is a number
+        parts = base_name.rsplit('.', 1)
+        if len(parts) == 2 and parts[1].isdigit():
+            base_name = parts[0]
+    
+    # Increment counter for this base name
+    name_counters[base_name] += 1
+    
+    # Create sequential name
+    sequential_name = f"{base_name}.{name_counters[base_name]:03d}"
+    object_sequential_names[obj] = sequential_name
+
+# Output file path (change this to your desired location)
+output_path = bpy.path.abspath("//transforms.csv")
+
+# Open CSV file for writing
+with open(output_path, mode='w', newline='') as file:
+    writer = csv.writer(file)
+    # Write header
+    writer.writerow(["Object Name", "Location X", "Location Y", "Location Z",
+                     "Rotation X (deg)", "Rotation Y (deg)", "Rotation Z (deg)",
+                     "Scale X", "Scale Y", "Scale Z"])
+    
+    # Loop through all mesh objects and write their data
+    for obj in mesh_objects:
+        loc = obj.location
+        rot = obj.rotation_euler
+        scale = obj.scale
+        
+        # Use the sequential name we determined
+        sequential_name = object_sequential_names[obj]
+        
+        writer.writerow([sequential_name,
+                         loc.x, loc.y, loc.z,
+                         rot.x * 57.2958, rot.y * 57.2958, rot.z * 57.2958,
+                         scale.x, scale.y, scale.z])
+
+print(f"Transform data exported to {output_path}")
+print(f"Processed {len(mesh_objects)} mesh objects with sequential naming")
